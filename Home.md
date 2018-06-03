@@ -68,4 +68,5 @@ The user interaction part could look like the content as seen below by starting 
 To use the project just download the files and execute "**index.html**". Note that all files(folder "**wiki_images**" excluded) should be placed in the same folder so that the functionality of the code is guaranteed.
 
 * 🅱️ utton "_WORKS_" activates a functional simple Stack Trace
+
 * 🅱️ utton "_BUGGY_" activates a recursive function, but efore that its call has to be activated within the file "**stack.js**"
