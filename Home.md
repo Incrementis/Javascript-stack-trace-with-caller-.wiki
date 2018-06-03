@@ -6,8 +6,9 @@
 [NEXT PROJECT  :arrow_forward: ](#)
 ***
 WARNING:
-The files and the code posted here contains recursive functions.
-Please use it with caution and only if you know what you are doing.
+
+The file "stack.js" contains a recursive function which will, if activated, shut down your browser.
+Please, use the project with caution and only if you know what you are doing.
 
 
 STILL IN WORK!!
