@@ -7,7 +7,7 @@
 ***
 ![ERROR: No image found!](https://github.com/Incrementis/Javascript-stack-trace-with-caller-/blob/master/wiki_images/Figure2.gif)
 
-The file "**stack.js**" contains a recursive function which will, if activated, shut down your browser.
+The file "**stack.js**" contains a recursive function which could, if activated, shut down your browser.
 Please, use the project with caution and only if you know what you are doing.
 ***
 
