@@ -3,7 +3,7 @@
 <sub>This repository is part of a larger <a href="https://github.com/Incrementis/Repository-INDEX-/wiki/Effective-Javascript">project!</a></sub>
 
 [:arrow_backward: PREVIOUS PROJECT](https://github.com/Incrementis/Javascript-recursion-with-arguments.callee-/wiki)|
-[NEXT PROJECT  :arrow_forward: ](#)
+[NEXT PROJECT  :arrow_forward: ](https://github.com/Incrementis/Javascript-prototype-and-instance-/wiki)
 ***
 ![ERROR: No image found!](https://github.com/Incrementis/Javascript-stack-trace-with-caller-/blob/master/wiki_images/Figure2.gif)
 
